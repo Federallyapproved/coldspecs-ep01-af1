@@ -1,9 +1,9 @@
 # ColdSpecs Ep01 — Air Force One (`1080×1920`, 30 FPS)
 
 ### Watch & Download Full Video (with Synced Voiceover + Sub-Bass Audio)
-- **[Direct Download `coldspecs_ep01_af1.mp4` (50.6 MB — GitHub Release v1.0.0)](https://github.com/Federallyapproved/coldspecs-ep01-af1/releases/download/v1.0.0/coldspecs_ep01_af1.mp4)**
-- **[Open Web Video Player (GitHub Pages)](https://federallyapproved.github.io/coldspecs-ep01-af1/)**
-- **[View Release Page (`v1.0.0`)](https://github.com/Federallyapproved/coldspecs-ep01-af1/releases/tag/v1.0.0)**
+- **[Watch Online in Browser (GitHub Pages Player)](https://federallyapproved.github.io/coldspecs-ep01-af1/)**
+- **[Direct Download `coldspecs_ep01_af1.mp4` (50.6 MB)](https://github.com/Federallyapproved/coldspecs-ep01-af1/raw/main/coldspecs_ep01_af1.mp4)**
+- **[View File on GitHub](https://github.com/Federallyapproved/coldspecs-ep01-af1/blob/main/coldspecs_ep01_af1.mp4)**
 
 ---
 
