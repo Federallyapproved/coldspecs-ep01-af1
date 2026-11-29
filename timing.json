@@ -1,0 +1,1212 @@
+{
+  "fps": 30,
+  "duration": 94.1976,
+  "start_frame": 1,
+  "end_frame": 2826,
+  "beats": {
+    "b1_intro": 0.0,
+    "b2_mojave": 13.7,
+    "b3_hangar": 34.08,
+    "b4_qatar": 59.7,
+    "b5_lufthansa": 81.39
+  },
+  "beat_frames": {
+    "b1_intro": 1,
+    "b2_mojave": 412,
+    "b3_hangar": 1023,
+    "b4_qatar": 1792,
+    "b5_lufthansa": 2443
+  },
+  "cues": {
+    "b1_two_russian": 4.12,
+    "b1_one_qatari": 6.76,
+    "b1_two_germany": 9.4,
+    "b2_transaero": 27.64,
+    "b3_gutting": 47.22,
+    "b3_doors": 51.2,
+    "b3_cracks": 54.16,
+    "b3_wiring": 54.66,
+    "b4_retrofit": 67.64,
+    "b4_defenses": 77.34,
+    "b4_hangar": 80.32,
+    "b5_400m": 86.52,
+    "b5_engines": 91.52,
+    "b5_cockpit": 92.1,
+    "b5_which_is_why": 93.24
+  },
+  "cue_frames": {
+    "b1_two_russian": 125,
+    "b1_one_qatari": 204,
+    "b1_two_germany": 283,
+    "b2_transaero": 830,
+    "b3_gutting": 1418,
+    "b3_doors": 1537,
+    "b3_cracks": 1626,
+    "b3_wiring": 1641,
+    "b4_retrofit": 2030,
+    "b4_defenses": 2321,
+    "b4_hangar": 2411,
+    "b5_400m": 2597,
+    "b5_engines": 2747,
+    "b5_cockpit": 2764,
+    "b5_which_is_why": 2798
+  },
+  "transcript": "America's next Air Force One wasn't built for a president. Two of them were built for a Russian airline. One was built for a Qatari royal, and two more came from Germany, just to be ripped for spare parts. When the Air Force needed to replace its aging 1990 jumbos, Boeing's 747 assembly line was winding down. Ordering two custom frames from scratch was so expensive, the Pentagon went bargain hunting in the Mojave Desert. Buying two unpainted airliners stranded when Russian carrier Transaero went bankrupt. On paper, buying finished planes saved money. Inside the hangar, it triggered an engineering nightmare. Crews couldn't install armored wiring and backup power plants on a rolling factory line. They had to gut completed airliners from the inside out. Cutting giant doors into load -bearing belly frames caused structural cracks, wiring reworks, and four years of delays past 2028. Too impatient to wait, the U .S. accepted a flying palace originally delivered to Qatar's royal fleet and rushed a 10 -month military retrofit to get it airborne as an Interim Air Force One. Even after flying 15 hours nonstop from China, rushed security gaps lacked full missile defenses, forcing it right back into a Texas hangar. And because Boeing shut down 747 production forever, the Pentagon just spent $400 million on two used Lufthansa jets just to strip their engines and glass. Which is why.",
+  "words": [
+    {
+      "word": "America's",
+      "start": 0.0,
+      "end": 0.6
+    },
+    {
+      "word": "next",
+      "start": 0.6,
+      "end": 0.92
+    },
+    {
+      "word": "Air",
+      "start": 0.92,
+      "end": 1.16
+    },
+    {
+      "word": "Force",
+      "start": 1.16,
+      "end": 1.4
+    },
+    {
+      "word": "One",
+      "start": 1.4,
+      "end": 1.82
+    },
+    {
+      "word": "wasn't",
+      "start": 1.82,
+      "end": 2.44
+    },
+    {
+      "word": "built",
+      "start": 2.44,
+      "end": 2.6
+    },
+    {
+      "word": "for",
+      "start": 2.6,
+      "end": 2.84
+    },
+    {
+      "word": "a",
+      "start": 2.84,
+      "end": 3.02
+    },
+    {
+      "word": "president.",
+      "start": 3.02,
+      "end": 3.34
+    },
+    {
+      "word": "Two",
+      "start": 4.12,
+      "end": 4.24
+    },
+    {
+      "word": "of",
+      "start": 4.24,
+      "end": 4.38
+    },
+    {
+      "word": "them",
+      "start": 4.38,
+      "end": 4.58
+    },
+    {
+      "word": "were",
+      "start": 4.58,
+      "end": 4.76
+    },
+    {
+      "word": "built",
+      "start": 4.76,
+      "end": 4.94
+    },
+    {
+      "word": "for",
+      "start": 4.94,
+      "end": 5.16
+    },
+    {
+      "word": "a",
+      "start": 5.16,
+      "end": 5.32
+    },
+    {
+      "word": "Russian",
+      "start": 5.32,
+      "end": 5.64
+    },
+    {
+      "word": "airline.",
+      "start": 5.64,
+      "end": 6.1
+    },
+    {
+      "word": "One",
+      "start": 6.76,
+      "end": 7.12
+    },
+    {
+      "word": "was",
+      "start": 7.12,
+      "end": 7.34
+    },
+    {
+      "word": "built",
+      "start": 7.34,
+      "end": 7.56
+    },
+    {
+      "word": "for",
+      "start": 7.56,
+      "end": 7.76
+    },
+    {
+      "word": "a",
+      "start": 7.76,
+      "end": 7.94
+    },
+    {
+      "word": "Qatari",
+      "start": 7.94,
+      "end": 8.26
+    },
+    {
+      "word": "royal,",
+      "start": 8.26,
+      "end": 8.66
+    },
+    {
+      "word": "and",
+      "start": 9.32,
+      "end": 9.4
+    },
+    {
+      "word": "two",
+      "start": 9.4,
+      "end": 9.64
+    },
+    {
+      "word": "more",
+      "start": 9.64,
+      "end": 9.92
+    },
+    {
+      "word": "came",
+      "start": 9.92,
+      "end": 10.18
+    },
+    {
+      "word": "from",
+      "start": 10.18,
+      "end": 10.38
+    },
+    {
+      "word": "Germany,",
+      "start": 10.38,
+      "end": 10.86
+    },
+    {
+      "word": "just",
+      "start": 11.24,
+      "end": 11.4
+    },
+    {
+      "word": "to",
+      "start": 11.4,
+      "end": 11.52
+    },
+    {
+      "word": "be",
+      "start": 11.52,
+      "end": 11.64
+    },
+    {
+      "word": "ripped",
+      "start": 11.64,
+      "end": 11.94
+    },
+    {
+      "word": "for",
+      "start": 11.94,
+      "end": 12.2
+    },
+    {
+      "word": "spare",
+      "start": 12.2,
+      "end": 12.46
+    },
+    {
+      "word": "parts.",
+      "start": 12.46,
+      "end": 12.92
+    },
+    {
+      "word": "When",
+      "start": 13.7,
+      "end": 13.78
+    },
+    {
+      "word": "the",
+      "start": 13.78,
+      "end": 13.9
+    },
+    {
+      "word": "Air",
+      "start": 13.9,
+      "end": 14.04
+    },
+    {
+      "word": "Force",
+      "start": 14.04,
+      "end": 14.28
+    },
+    {
+      "word": "needed",
+      "start": 14.28,
+      "end": 14.5
+    },
+    {
+      "word": "to",
+      "start": 14.5,
+      "end": 14.72
+    },
+    {
+      "word": "replace",
+      "start": 14.72,
+      "end": 15.06
+    },
+    {
+      "word": "its",
+      "start": 15.06,
+      "end": 15.28
+    },
+    {
+      "word": "aging",
+      "start": 15.28,
+      "end": 15.7
+    },
+    {
+      "word": "1990",
+      "start": 15.7,
+      "end": 16.4
+    },
+    {
+      "word": "jumbos,",
+      "start": 16.4,
+      "end": 17.1
+    },
+    {
+      "word": "Boeing's",
+      "start": 17.88,
+      "end": 18.02
+    },
+    {
+      "word": "747",
+      "start": 18.02,
+      "end": 18.56
+    },
+    {
+      "word": "assembly",
+      "start": 18.56,
+      "end": 19.32
+    },
+    {
+      "word": "line",
+      "start": 19.32,
+      "end": 19.64
+    },
+    {
+      "word": "was",
+      "start": 19.64,
+      "end": 19.82
+    },
+    {
+      "word": "winding",
+      "start": 19.82,
+      "end": 20.16
+    },
+    {
+      "word": "down.",
+      "start": 20.16,
+      "end": 20.68
+    },
+    {
+      "word": "Ordering",
+      "start": 21.36,
+      "end": 21.72
+    },
+    {
+      "word": "two",
+      "start": 21.72,
+      "end": 22.0
+    },
+    {
+      "word": "custom",
+      "start": 22.0,
+      "end": 22.36
+    },
+    {
+      "word": "frames",
+      "start": 22.36,
+      "end": 22.74
+    },
+    {
+      "word": "from",
+      "start": 22.74,
+      "end": 22.98
+    },
+    {
+      "word": "scratch",
+      "start": 22.98,
+      "end": 23.4
+    },
+    {
+      "word": "was",
+      "start": 23.4,
+      "end": 23.68
+    },
+    {
+      "word": "so",
+      "start": 23.68,
+      "end": 24.02
+    },
+    {
+      "word": "expensive,",
+      "start": 24.02,
+      "end": 24.64
+    },
+    {
+      "word": "the",
+      "start": 25.1,
+      "end": 25.22
+    },
+    {
+      "word": "Pentagon",
+      "start": 25.22,
+      "end": 25.56
+    },
+    {
+      "word": "went",
+      "start": 25.56,
+      "end": 25.86
+    },
+    {
+      "word": "bargain",
+      "start": 25.86,
+      "end": 26.26
+    },
+    {
+      "word": "hunting",
+      "start": 26.26,
+      "end": 26.58
+    },
+    {
+      "word": "in",
+      "start": 26.58,
+      "end": 26.8
+    },
+    {
+      "word": "the",
+      "start": 26.8,
+      "end": 26.92
+    },
+    {
+      "word": "Mojave",
+      "start": 26.92,
+      "end": 27.24
+    },
+    {
+      "word": "Desert.",
+      "start": 27.24,
+      "end": 27.64
+    },
+    {
+      "word": "Buying",
+      "start": 27.64,
+      "end": 28.58
+    },
+    {
+      "word": "two",
+      "start": 28.58,
+      "end": 28.86
+    },
+    {
+      "word": "unpainted",
+      "start": 28.86,
+      "end": 29.56
+    },
+    {
+      "word": "airliners",
+      "start": 29.56,
+      "end": 30.18
+    },
+    {
+      "word": "stranded",
+      "start": 30.18,
+      "end": 30.7
+    },
+    {
+      "word": "when",
+      "start": 30.7,
+      "end": 31.04
+    },
+    {
+      "word": "Russian",
+      "start": 31.04,
+      "end": 31.4
+    },
+    {
+      "word": "carrier",
+      "start": 31.4,
+      "end": 31.8
+    },
+    {
+      "word": "Transaero",
+      "start": 31.8,
+      "end": 32.52
+    },
+    {
+      "word": "went",
+      "start": 32.52,
+      "end": 32.8
+    },
+    {
+      "word": "bankrupt.",
+      "start": 32.8,
+      "end": 33.3
+    },
+    {
+      "word": "On",
+      "start": 34.08,
+      "end": 34.2
+    },
+    {
+      "word": "paper,",
+      "start": 34.2,
+      "end": 34.56
+    },
+    {
+      "word": "buying",
+      "start": 35.12,
+      "end": 35.3
+    },
+    {
+      "word": "finished",
+      "start": 35.3,
+      "end": 35.66
+    },
+    {
+      "word": "planes",
+      "start": 35.66,
+      "end": 36.08
+    },
+    {
+      "word": "saved",
+      "start": 36.08,
+      "end": 36.46
+    },
+    {
+      "word": "money.",
+      "start": 36.46,
+      "end": 36.86
+    },
+    {
+      "word": "Inside",
+      "start": 37.7,
+      "end": 37.96
+    },
+    {
+      "word": "the",
+      "start": 37.96,
+      "end": 38.18
+    },
+    {
+      "word": "hangar,",
+      "start": 38.18,
+      "end": 38.44
+    },
+    {
+      "word": "it",
+      "start": 38.82,
+      "end": 38.94
+    },
+    {
+      "word": "triggered",
+      "start": 38.94,
+      "end": 39.24
+    },
+    {
+      "word": "an",
+      "start": 39.24,
+      "end": 39.52
+    },
+    {
+      "word": "engineering",
+      "start": 39.52,
+      "end": 40.14
+    },
+    {
+      "word": "nightmare.",
+      "start": 40.14,
+      "end": 40.84
+    },
+    {
+      "word": "Crews",
+      "start": 41.68,
+      "end": 41.98
+    },
+    {
+      "word": "couldn't",
+      "start": 41.98,
+      "end": 42.2
+    },
+    {
+      "word": "install",
+      "start": 42.2,
+      "end": 42.64
+    },
+    {
+      "word": "armored",
+      "start": 42.64,
+      "end": 43.02
+    },
+    {
+      "word": "wiring",
+      "start": 43.02,
+      "end": 43.58
+    },
+    {
+      "word": "and",
+      "start": 43.58,
+      "end": 43.8
+    },
+    {
+      "word": "backup",
+      "start": 43.8,
+      "end": 44.1
+    },
+    {
+      "word": "power",
+      "start": 44.1,
+      "end": 44.5
+    },
+    {
+      "word": "plants",
+      "start": 44.5,
+      "end": 44.82
+    },
+    {
+      "word": "on",
+      "start": 44.82,
+      "end": 44.98
+    },
+    {
+      "word": "a",
+      "start": 44.98,
+      "end": 45.16
+    },
+    {
+      "word": "rolling",
+      "start": 45.16,
+      "end": 45.42
+    },
+    {
+      "word": "factory",
+      "start": 45.42,
+      "end": 45.86
+    },
+    {
+      "word": "line.",
+      "start": 45.86,
+      "end": 46.24
+    },
+    {
+      "word": "They",
+      "start": 46.8,
+      "end": 46.92
+    },
+    {
+      "word": "had",
+      "start": 46.92,
+      "end": 47.08
+    },
+    {
+      "word": "to",
+      "start": 47.08,
+      "end": 47.22
+    },
+    {
+      "word": "gut",
+      "start": 47.22,
+      "end": 47.52
+    },
+    {
+      "word": "completed",
+      "start": 47.52,
+      "end": 48.02
+    },
+    {
+      "word": "airliners",
+      "start": 48.02,
+      "end": 48.62
+    },
+    {
+      "word": "from",
+      "start": 48.62,
+      "end": 48.88
+    },
+    {
+      "word": "the",
+      "start": 48.88,
+      "end": 49.04
+    },
+    {
+      "word": "inside",
+      "start": 49.04,
+      "end": 49.5
+    },
+    {
+      "word": "out.",
+      "start": 49.5,
+      "end": 49.88
+    },
+    {
+      "word": "Cutting",
+      "start": 50.72,
+      "end": 50.72
+    },
+    {
+      "word": "giant",
+      "start": 50.72,
+      "end": 51.2
+    },
+    {
+      "word": "doors",
+      "start": 51.2,
+      "end": 51.56
+    },
+    {
+      "word": "into",
+      "start": 51.56,
+      "end": 51.84
+    },
+    {
+      "word": "load",
+      "start": 51.84,
+      "end": 52.2
+    },
+    {
+      "word": "-bearing",
+      "start": 52.2,
+      "end": 52.48
+    },
+    {
+      "word": "belly",
+      "start": 52.48,
+      "end": 52.78
+    },
+    {
+      "word": "frames",
+      "start": 52.78,
+      "end": 53.2
+    },
+    {
+      "word": "caused",
+      "start": 53.2,
+      "end": 53.52
+    },
+    {
+      "word": "structural",
+      "start": 53.52,
+      "end": 54.16
+    },
+    {
+      "word": "cracks,",
+      "start": 54.16,
+      "end": 54.66
+    },
+    {
+      "word": "wiring",
+      "start": 54.66,
+      "end": 55.4
+    },
+    {
+      "word": "reworks,",
+      "start": 55.4,
+      "end": 55.96
+    },
+    {
+      "word": "and",
+      "start": 56.44,
+      "end": 56.46
+    },
+    {
+      "word": "four",
+      "start": 56.46,
+      "end": 56.84
+    },
+    {
+      "word": "years",
+      "start": 56.84,
+      "end": 57.16
+    },
+    {
+      "word": "of",
+      "start": 57.16,
+      "end": 57.36
+    },
+    {
+      "word": "delays",
+      "start": 57.36,
+      "end": 57.74
+    },
+    {
+      "word": "past",
+      "start": 57.74,
+      "end": 58.12
+    },
+    {
+      "word": "2028.",
+      "start": 58.12,
+      "end": 59.06
+    },
+    {
+      "word": "Too",
+      "start": 59.7,
+      "end": 59.9
+    },
+    {
+      "word": "impatient",
+      "start": 59.9,
+      "end": 60.3
+    },
+    {
+      "word": "to",
+      "start": 60.3,
+      "end": 60.56
+    },
+    {
+      "word": "wait,",
+      "start": 60.56,
+      "end": 60.84
+    },
+    {
+      "word": "the",
+      "start": 61.18,
+      "end": 61.38
+    },
+    {
+      "word": "U",
+      "start": 61.38,
+      "end": 61.54
+    },
+    {
+      "word": ".S.",
+      "start": 61.54,
+      "end": 61.7
+    },
+    {
+      "word": "accepted",
+      "start": 61.7,
+      "end": 62.14
+    },
+    {
+      "word": "a",
+      "start": 62.14,
+      "end": 62.32
+    },
+    {
+      "word": "flying",
+      "start": 62.32,
+      "end": 62.68
+    },
+    {
+      "word": "palace",
+      "start": 62.68,
+      "end": 63.1
+    },
+    {
+      "word": "originally",
+      "start": 63.1,
+      "end": 63.54
+    },
+    {
+      "word": "delivered",
+      "start": 63.54,
+      "end": 64.08
+    },
+    {
+      "word": "to",
+      "start": 64.08,
+      "end": 64.34
+    },
+    {
+      "word": "Qatar's",
+      "start": 64.34,
+      "end": 64.82
+    },
+    {
+      "word": "royal",
+      "start": 64.82,
+      "end": 65.04
+    },
+    {
+      "word": "fleet",
+      "start": 65.04,
+      "end": 65.48
+    },
+    {
+      "word": "and",
+      "start": 65.48,
+      "end": 66.08
+    },
+    {
+      "word": "rushed",
+      "start": 66.08,
+      "end": 66.36
+    },
+    {
+      "word": "a",
+      "start": 66.36,
+      "end": 66.6
+    },
+    {
+      "word": "10",
+      "start": 66.6,
+      "end": 66.88
+    },
+    {
+      "word": "-month",
+      "start": 66.88,
+      "end": 67.1
+    },
+    {
+      "word": "military",
+      "start": 67.1,
+      "end": 67.64
+    },
+    {
+      "word": "retrofit",
+      "start": 67.64,
+      "end": 68.3
+    },
+    {
+      "word": "to",
+      "start": 68.3,
+      "end": 68.5
+    },
+    {
+      "word": "get",
+      "start": 68.5,
+      "end": 68.64
+    },
+    {
+      "word": "it",
+      "start": 68.64,
+      "end": 68.82
+    },
+    {
+      "word": "airborne",
+      "start": 68.82,
+      "end": 69.22
+    },
+    {
+      "word": "as",
+      "start": 69.22,
+      "end": 69.44
+    },
+    {
+      "word": "an",
+      "start": 69.44,
+      "end": 69.58
+    },
+    {
+      "word": "Interim",
+      "start": 69.58,
+      "end": 70.06
+    },
+    {
+      "word": "Air",
+      "start": 70.06,
+      "end": 70.28
+    },
+    {
+      "word": "Force",
+      "start": 70.28,
+      "end": 70.56
+    },
+    {
+      "word": "One.",
+      "start": 70.56,
+      "end": 70.94
+    },
+    {
+      "word": "Even",
+      "start": 71.6,
+      "end": 71.82
+    },
+    {
+      "word": "after",
+      "start": 71.82,
+      "end": 72.08
+    },
+    {
+      "word": "flying",
+      "start": 72.08,
+      "end": 72.46
+    },
+    {
+      "word": "15",
+      "start": 72.46,
+      "end": 73.08
+    },
+    {
+      "word": "hours",
+      "start": 73.08,
+      "end": 73.52
+    },
+    {
+      "word": "nonstop",
+      "start": 73.52,
+      "end": 74.26
+    },
+    {
+      "word": "from",
+      "start": 74.26,
+      "end": 74.52
+    },
+    {
+      "word": "China,",
+      "start": 74.52,
+      "end": 74.98
+    },
+    {
+      "word": "rushed",
+      "start": 75.58,
+      "end": 75.72
+    },
+    {
+      "word": "security",
+      "start": 75.72,
+      "end": 76.26
+    },
+    {
+      "word": "gaps",
+      "start": 76.26,
+      "end": 76.66
+    },
+    {
+      "word": "lacked",
+      "start": 76.66,
+      "end": 76.98
+    },
+    {
+      "word": "full",
+      "start": 76.98,
+      "end": 77.34
+    },
+    {
+      "word": "missile",
+      "start": 77.34,
+      "end": 77.68
+    },
+    {
+      "word": "defenses,",
+      "start": 77.68,
+      "end": 78.2
+    },
+    {
+      "word": "forcing",
+      "start": 78.7,
+      "end": 78.96
+    },
+    {
+      "word": "it",
+      "start": 78.96,
+      "end": 79.18
+    },
+    {
+      "word": "right",
+      "start": 79.18,
+      "end": 79.52
+    },
+    {
+      "word": "back",
+      "start": 79.52,
+      "end": 79.86
+    },
+    {
+      "word": "into",
+      "start": 79.86,
+      "end": 80.1
+    },
+    {
+      "word": "a",
+      "start": 80.1,
+      "end": 80.32
+    },
+    {
+      "word": "Texas",
+      "start": 80.32,
+      "end": 80.56
+    },
+    {
+      "word": "hangar.",
+      "start": 80.56,
+      "end": 80.88
+    },
+    {
+      "word": "And",
+      "start": 81.39,
+      "end": 81.74
+    },
+    {
+      "word": "because",
+      "start": 81.74,
+      "end": 82.04
+    },
+    {
+      "word": "Boeing",
+      "start": 82.04,
+      "end": 82.36
+    },
+    {
+      "word": "shut",
+      "start": 82.36,
+      "end": 82.72
+    },
+    {
+      "word": "down",
+      "start": 82.72,
+      "end": 83.0
+    },
+    {
+      "word": "747",
+      "start": 83.0,
+      "end": 83.58
+    },
+    {
+      "word": "production",
+      "start": 83.58,
+      "end": 84.32
+    },
+    {
+      "word": "forever,",
+      "start": 84.32,
+      "end": 84.84
+    },
+    {
+      "word": "the",
+      "start": 85.48,
+      "end": 85.54
+    },
+    {
+      "word": "Pentagon",
+      "start": 85.54,
+      "end": 85.88
+    },
+    {
+      "word": "just",
+      "start": 85.88,
+      "end": 86.24
+    },
+    {
+      "word": "spent",
+      "start": 86.24,
+      "end": 86.52
+    },
+    {
+      "word": "$400",
+      "start": 86.52,
+      "end": 87.2
+    },
+    {
+      "word": "million",
+      "start": 87.2,
+      "end": 87.74
+    },
+    {
+      "word": "on",
+      "start": 87.74,
+      "end": 88.5
+    },
+    {
+      "word": "two",
+      "start": 88.5,
+      "end": 88.88
+    },
+    {
+      "word": "used",
+      "start": 88.88,
+      "end": 89.32
+    },
+    {
+      "word": "Lufthansa",
+      "start": 89.32,
+      "end": 90.0
+    },
+    {
+      "word": "jets",
+      "start": 90.0,
+      "end": 90.18
+    },
+    {
+      "word": "just",
+      "start": 90.18,
+      "end": 90.8
+    },
+    {
+      "word": "to",
+      "start": 90.8,
+      "end": 91.0
+    },
+    {
+      "word": "strip",
+      "start": 91.0,
+      "end": 91.32
+    },
+    {
+      "word": "their",
+      "start": 91.32,
+      "end": 91.52
+    },
+    {
+      "word": "engines",
+      "start": 91.52,
+      "end": 91.86
+    },
+    {
+      "word": "and",
+      "start": 91.86,
+      "end": 92.1
+    },
+    {
+      "word": "glass.",
+      "start": 92.1,
+      "end": 92.44
+    },
+    {
+      "word": "Which",
+      "start": 93.24,
+      "end": 93.38
+    },
+    {
+      "word": "is",
+      "start": 93.38,
+      "end": 93.54
+    },
+    {
+      "word": "why.",
+      "start": 93.54,
+      "end": 93.9
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ColdSpecs Ep01 — Air Force One (1080×1920, 30 FPS)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #030509;
+      color: #f0f4fa;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      gap: 16px;
+    }
+    .header { text-align: center; }
+    .header h1 { font-size: 1.15rem; letter-spacing: 0.04em; color: #ffffff; }
+    .header p { font-size: 0.82rem; color: #7e95b2; margin-top: 4px; }
+    video {
+      width: min(92vw, 420px);
+      aspect-ratio: 9 / 16;
+      border-radius: 14px;
+      border: 1px solid rgba(0, 210, 255, 0.28);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.75);
+      background: #030509;
+    }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ff9628;
+      color: #030509;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 11px 20px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    a.btn.secondary {
+      background: #132033;
+      color: #dce7f7;
+      border: 1px solid rgba(0, 210, 255, 0.25);
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>COLDSPECS EP01 — AIR FORCE ONE (1080×1920)</h1>
+    <p>94.20s · 30 FPS · H.264 High + AAC 192k · Seamless Loop</p>
+  </div>
+  <video src="coldspecs_ep01_af1.mp4" poster="assets/poster.jpg" preload="metadata" controls loop playsinline></video>
+  <div class="actions">
+    <a class="btn" href="https://github.com/Federallyapproved/coldspecs-ep01-af1/releases/download/v1.0.0/coldspecs_ep01_af1.mp4" download="coldspecs_ep01_af1.mp4">
+      Download MP4 (50.6 MB)
+    </a>
+    <a class="btn secondary" href="https://github.com/Federallyapproved/coldspecs-ep01-af1">
+      View Repository
+    </a>
+  </div>
+</body>
+</html>

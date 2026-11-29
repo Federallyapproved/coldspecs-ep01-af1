@@ -1,0 +1,98 @@
+[Script Info]
+Title: ColdSpecs Ep01 Air Force One Cutaway
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Montserrat ExtraBold,72,&H00FFFFFF,&H002896FF,&H00000000,&H88000000,-1,0,0,0,100,100,1.5,0,1,6,3,2,70,70,600,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.15,Default,,0,0,0,,{\fad(25,20)}AMERICA'S NEXT AIR
+Dialogue: 0,0:00:01.16,0:00:02.43,Default,,0,0,0,,{\fad(25,20)}FORCE ONE WASN'T
+Dialogue: 0,0:00:02.44,0:00:03.01,Default,,0,0,0,,{\fad(25,20)}BUILT FOR A
+Dialogue: 0,0:00:03.02,0:00:03.44,Default,,0,0,0,,{\fad(25,20)}PRESIDENT.
+Dialogue: 0,0:00:04.12,0:00:04.57,Default,,0,0,0,,{\fad(25,20)}TWO OF THEM
+Dialogue: 0,0:00:04.58,0:00:05.15,Default,,0,0,0,,{\fad(25,20)}WERE BUILT FOR
+Dialogue: 0,0:00:05.16,0:00:06.20,Default,,0,0,0,,{\fad(25,20)}A {\c&H002896FF&}RUSSIAN{\c&H00FFFFFF&} AIRLINE.
+Dialogue: 0,0:00:06.76,0:00:07.55,Default,,0,0,0,,{\fad(25,20)}ONE WAS BUILT
+Dialogue: 0,0:00:07.56,0:00:08.25,Default,,0,0,0,,{\fad(25,20)}FOR A {\c&H002896FF&}QATARI{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.26,0:00:09.63,Default,,0,0,0,,{\fad(25,20)}ROYAL, AND TWO
+Dialogue: 0,0:00:09.64,0:00:10.37,Default,,0,0,0,,{\fad(25,20)}MORE CAME FROM
+Dialogue: 0,0:00:10.38,0:00:11.51,Default,,0,0,0,,{\fad(25,20)}{\c&H002896FF&}GERMANY,{\c&H00FFFFFF&} JUST TO
+Dialogue: 0,0:00:11.52,0:00:12.19,Default,,0,0,0,,{\fad(25,20)}BE RIPPED FOR
+Dialogue: 0,0:00:12.20,0:00:13.02,Default,,0,0,0,,{\fad(25,20)}SPARE PARTS.
+Dialogue: 0,0:00:13.70,0:00:14.03,Default,,0,0,0,,{\fad(25,20)}WHEN THE AIR
+Dialogue: 0,0:00:14.04,0:00:14.71,Default,,0,0,0,,{\fad(25,20)}FORCE NEEDED TO
+Dialogue: 0,0:00:14.72,0:00:15.69,Default,,0,0,0,,{\fad(25,20)}REPLACE ITS AGING
+Dialogue: 0,0:00:15.70,0:00:17.20,Default,,0,0,0,,{\fad(25,20)}1990 JUMBOS,
+Dialogue: 0,0:00:17.88,0:00:19.31,Default,,0,0,0,,{\fad(25,20)}BOEING'S 747 ASSEMBLY
+Dialogue: 0,0:00:19.32,0:00:20.15,Default,,0,0,0,,{\fad(25,20)}LINE WAS WINDING
+Dialogue: 0,0:00:20.16,0:00:20.78,Default,,0,0,0,,{\fad(25,20)}DOWN.
+Dialogue: 0,0:00:21.36,0:00:22.35,Default,,0,0,0,,{\fad(25,20)}ORDERING TWO CUSTOM
+Dialogue: 0,0:00:22.36,0:00:23.39,Default,,0,0,0,,{\fad(25,20)}FRAMES FROM SCRATCH
+Dialogue: 0,0:00:23.40,0:00:24.74,Default,,0,0,0,,{\fad(25,20)}WAS SO EXPENSIVE,
+Dialogue: 0,0:00:25.10,0:00:25.85,Default,,0,0,0,,{\fad(25,20)}THE PENTAGON WENT
+Dialogue: 0,0:00:25.86,0:00:26.79,Default,,0,0,0,,{\fad(25,20)}BARGAIN HUNTING IN
+Dialogue: 0,0:00:26.80,0:00:27.63,Default,,0,0,0,,{\fad(25,20)}THE MOJAVE DESERT.
+Dialogue: 0,0:00:27.64,0:00:29.55,Default,,0,0,0,,{\fad(25,20)}BUYING TWO UNPAINTED
+Dialogue: 0,0:00:29.56,0:00:30.69,Default,,0,0,0,,{\fad(25,20)}AIRLINERS STRANDED
+Dialogue: 0,0:00:30.70,0:00:31.79,Default,,0,0,0,,{\fad(25,20)}WHEN {\c&H002896FF&}RUSSIAN{\c&H00FFFFFF&} CARRIER
+Dialogue: 0,0:00:31.80,0:00:32.79,Default,,0,0,0,,{\fad(25,20)}TRANSAERO WENT
+Dialogue: 0,0:00:32.80,0:00:33.40,Default,,0,0,0,,{\fad(25,20)}BANKRUPT.
+Dialogue: 0,0:00:34.08,0:00:34.66,Default,,0,0,0,,{\fad(25,20)}ON PAPER,
+Dialogue: 0,0:00:35.12,0:00:36.07,Default,,0,0,0,,{\fad(25,20)}BUYING FINISHED PLANES
+Dialogue: 0,0:00:36.08,0:00:36.96,Default,,0,0,0,,{\fad(25,20)}SAVED MONEY.
+Dialogue: 0,0:00:37.70,0:00:38.54,Default,,0,0,0,,{\fad(25,20)}INSIDE THE HANGAR,
+Dialogue: 0,0:00:38.82,0:00:39.51,Default,,0,0,0,,{\fad(25,20)}IT TRIGGERED AN
+Dialogue: 0,0:00:39.52,0:00:40.94,Default,,0,0,0,,{\fad(25,20)}ENGINEERING {\c&H002896FF&}NIGHTMARE.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.68,0:00:42.63,Default,,0,0,0,,{\fad(25,20)}CREWS COULDN'T INSTALL
+Dialogue: 0,0:00:42.64,0:00:43.79,Default,,0,0,0,,{\fad(25,20)}ARMORED WIRING AND
+Dialogue: 0,0:00:43.80,0:00:44.81,Default,,0,0,0,,{\fad(25,20)}BACKUP POWER PLANTS
+Dialogue: 0,0:00:44.82,0:00:45.41,Default,,0,0,0,,{\fad(25,20)}ON A ROLLING
+Dialogue: 0,0:00:45.42,0:00:46.34,Default,,0,0,0,,{\fad(25,20)}FACTORY LINE.
+Dialogue: 0,0:00:46.80,0:00:47.21,Default,,0,0,0,,{\fad(25,20)}THEY HAD TO
+Dialogue: 0,0:00:47.22,0:00:48.01,Default,,0,0,0,,{\fad(25,20)}GUT COMPLETED
+Dialogue: 0,0:00:48.02,0:00:49.03,Default,,0,0,0,,{\fad(25,20)}AIRLINERS FROM THE
+Dialogue: 0,0:00:49.04,0:00:49.98,Default,,0,0,0,,{\fad(25,20)}INSIDE OUT.
+Dialogue: 0,0:00:50.72,0:00:51.55,Default,,0,0,0,,{\fad(25,20)}CUTTING GIANT DOORS
+Dialogue: 0,0:00:51.56,0:00:52.47,Default,,0,0,0,,{\fad(25,20)}INTO LOAD-BEARING
+Dialogue: 0,0:00:52.48,0:00:53.51,Default,,0,0,0,,{\fad(25,20)}BELLY FRAMES CAUSED
+Dialogue: 0,0:00:53.52,0:00:54.65,Default,,0,0,0,,{\fad(25,20)}STRUCTURAL {\c&H002896FF&}CRACKS,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:54.66,0:00:56.06,Default,,0,0,0,,{\fad(25,20)}WIRING REWORKS,
+Dialogue: 0,0:00:56.44,0:00:57.15,Default,,0,0,0,,{\fad(25,20)}AND FOUR YEARS
+Dialogue: 0,0:00:57.16,0:00:58.11,Default,,0,0,0,,{\fad(25,20)}OF DELAYS PAST
+Dialogue: 0,0:00:58.12,0:00:59.16,Default,,0,0,0,,{\fad(25,20)}{\c&H002896FF&}2028.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:59.70,0:01:00.55,Default,,0,0,0,,{\fad(25,20)}TOO IMPATIENT TO
+Dialogue: 0,0:01:00.56,0:01:01.69,Default,,0,0,0,,{\fad(25,20)}WAIT, THE U.S.
+Dialogue: 0,0:01:01.70,0:01:02.67,Default,,0,0,0,,{\fad(25,20)}ACCEPTED A FLYING
+Dialogue: 0,0:01:02.68,0:01:03.53,Default,,0,0,0,,{\fad(25,20)}{\c&H002896FF&}PALACE{\c&H00FFFFFF&} ORIGINALLY
+Dialogue: 0,0:01:03.54,0:01:04.81,Default,,0,0,0,,{\fad(25,20)}DELIVERED TO QATAR'S
+Dialogue: 0,0:01:04.82,0:01:06.07,Default,,0,0,0,,{\fad(25,20)}ROYAL FLEET AND
+Dialogue: 0,0:01:06.08,0:01:07.09,Default,,0,0,0,,{\fad(25,20)}RUSHED A 10-MONTH
+Dialogue: 0,0:01:07.10,0:01:08.49,Default,,0,0,0,,{\fad(25,20)}MILITARY RETROFIT TO
+Dialogue: 0,0:01:08.50,0:01:09.21,Default,,0,0,0,,{\fad(25,20)}GET IT AIRBORNE
+Dialogue: 0,0:01:09.22,0:01:10.05,Default,,0,0,0,,{\fad(25,20)}AS AN INTERIM
+Dialogue: 0,0:01:10.06,0:01:11.04,Default,,0,0,0,,{\fad(25,20)}AIR FORCE ONE.
+Dialogue: 0,0:01:11.60,0:01:12.45,Default,,0,0,0,,{\fad(25,20)}EVEN AFTER FLYING
+Dialogue: 0,0:01:12.46,0:01:14.25,Default,,0,0,0,,{\fad(25,20)}15 HOURS NONSTOP
+Dialogue: 0,0:01:14.26,0:01:15.08,Default,,0,0,0,,{\fad(25,20)}FROM CHINA,
+Dialogue: 0,0:01:15.58,0:01:16.65,Default,,0,0,0,,{\fad(25,20)}RUSHED SECURITY GAPS
+Dialogue: 0,0:01:16.66,0:01:17.67,Default,,0,0,0,,{\fad(25,20)}LACKED FULL MISSILE
+Dialogue: 0,0:01:17.68,0:01:19.17,Default,,0,0,0,,{\fad(25,20)}DEFENSES, FORCING IT
+Dialogue: 0,0:01:19.18,0:01:20.09,Default,,0,0,0,,{\fad(25,20)}RIGHT BACK INTO
+Dialogue: 0,0:01:20.10,0:01:20.98,Default,,0,0,0,,{\fad(25,20)}A TEXAS HANGAR.
+Dialogue: 0,0:01:21.39,0:01:22.35,Default,,0,0,0,,{\fad(25,20)}AND BECAUSE BOEING
+Dialogue: 0,0:01:22.36,0:01:23.57,Default,,0,0,0,,{\fad(25,20)}SHUT DOWN 747
+Dialogue: 0,0:01:23.58,0:01:24.94,Default,,0,0,0,,{\fad(25,20)}PRODUCTION FOREVER,
+Dialogue: 0,0:01:25.48,0:01:26.23,Default,,0,0,0,,{\fad(25,20)}THE PENTAGON JUST
+Dialogue: 0,0:01:26.24,0:01:27.73,Default,,0,0,0,,{\fad(25,20)}SPENT {\c&H002896FF&}$400{\c&H00FFFFFF&} {\c&H002896FF&}MILLION{\c&H00FFFFFF&}
+Dialogue: 0,0:01:27.74,0:01:29.31,Default,,0,0,0,,{\fad(25,20)}ON TWO USED
+Dialogue: 0,0:01:29.32,0:01:30.79,Default,,0,0,0,,{\fad(25,20)}LUFTHANSA JETS JUST
+Dialogue: 0,0:01:30.80,0:01:31.51,Default,,0,0,0,,{\fad(25,20)}TO STRIP THEIR
+Dialogue: 0,0:01:31.52,0:01:32.54,Default,,0,0,0,,{\fad(25,20)}ENGINES AND GLASS.
+Dialogue: 0,0:01:33.24,0:01:34.18,Default,,0,0,0,,{\fad(25,20)}WHICH IS WHY.
