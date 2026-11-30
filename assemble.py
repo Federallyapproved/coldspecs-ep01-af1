@@ -29,16 +29,24 @@ OUTPUT_MP4 = WORKSPACE / "coldspecs_ep01_af1.mp4"
 # High-stakes keywords to color-pop in glowing amber-gold (&H002896FF& in ASS BGR)
 HIGHLIGHT_KEYWORDS = {
     "RUSSIAN",
+    "TRANSAERO",
     "QATARI",
     "GERMANY",
+    "LUFTHANSA",
+    "MOJAVE",
     "NIGHTMARE",
+    "GUT",
     "CRACKS",
     "CRACK",
     "2028",
     "PALACE",
+    "CHINA",
+    "TEXAS",
     "400",
     "400M",
     "MILLION",
+    "STRIP",
+    "ENGINES",
 }
 
 AMBER_BGR = "&H002896FF&"
@@ -240,12 +248,20 @@ def build_master_audio(timing: dict) -> Path:
     plus subtle metallic whoosh transitions on the 4 beat cuts, mixed cleanly underneath voiceover.mp3.
     """
     duration = float(timing["duration"])
-    beats = timing["beats"]
     cut_times = [
-        float(beats["b2_mojave"]),
-        float(beats["b3_hangar"]),
-        float(beats["b4_qatar"]),
-        float(beats["b5_lufthansa"]),
+        1.82,   # AF1 laser livery peel
+        13.70,  # Cut to Boeing Everett Assembly Line
+        25.10,  # Cut to Mojave Desert Boneyard
+        34.08,  # Cut to USAF Modification Hangar
+        47.22,  # Cabin gutting disassembly
+        50.72,  # Belly laser door cutting
+        59.70,  # Cut to Qatar Royal VVIP Apron
+        66.08,  # 10-month military server rack retrofit
+        71.20,  # Cut to 35,000 ft flight from China
+        78.36,  # Cut to Texas Hangar arrival
+        80.50,  # Texas Hangar steel doors slam shut
+        81.39,  # Cut to Lufthansa teardown apron
+        91.00,  # 8 GEnx engines & cockpit glass strip
     ]
 
     whoosh_wav = Path("/tmp/metallic_whooshes.wav")
@@ -262,7 +278,7 @@ def build_master_audio(timing: dict) -> Path:
         f"aevalsrc='{aeval_expr}':s=44100:c=stereo:d={duration:.4f},"
         f"lowpass=f=150,volume=-24dB,"
         f"afade=t=in:st=0:d=0.03,afade=t=out:st={fade_out_st:.4f}:d=0.04[drone];"
-        f"[1:a]volume=0.85[whoosh];"
+        f"[1:a]volume=0.80[whoosh];"
         f"[0:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo[vo];"
         f"[vo][drone][whoosh]amix=inputs=3:duration=first:dropout_transition=0:normalize=0,"
         f"alimiter=limit=0.95[outa]"
@@ -280,15 +296,23 @@ def build_master_audio(timing: dict) -> Path:
     ], check=True)
 
     whoosh_wav.unlink(missing_ok=True)
-    print(f"[AUDIO] Synthesized -24dB 45Hz+90Hz drone + 4 beat whooshes -> {AUDIO_MASTER_WAV}")
+    print(f"[AUDIO] Synthesized -24dB 45Hz+90Hz drone + {len(cut_times)} scene/action whooshes -> {AUDIO_MASTER_WAV}")
     return AUDIO_MASTER_WAV
+
+
+def clean_blender_env(extra: dict = None) -> dict:
+    env = {k: v for k, v in os.environ.items() if not k.startswith("PYTHON") and not k.startswith("PYENV")}
+    env["PATH"] = "/usr/bin:/bin"
+    if extra:
+        env.update(extra)
+    return env
 
 
 def run_blender_render(res_w: int, res_h: int, out_dir: Path, frame_list=None, frame_range=None, total_frames: int = 0):
     out_dir.mkdir(parents=True, exist_ok=True)
 
     base_args = [
-        "blender", "-b", "-noaudio",
+        "/usr/bin/blender", "-b", "-noaudio",
         "-P", str(WORKSPACE / "scene_af1.py"),
         "--",
         str(TIMING_JSON),
@@ -298,8 +322,7 @@ def run_blender_render(res_w: int, res_h: int, out_dir: Path, frame_list=None, f
     ]
 
     if frame_list or frame_range or total_frames < 100:
-        env = os.environ.copy()
-        env.setdefault("DISPLAY", ":99")
+        env = clean_blender_env()
         cmd = list(base_args)
         if frame_list:
             cmd.extend(["--frames", ",".join(str(f) for f in frame_list)])
@@ -309,16 +332,13 @@ def run_blender_render(res_w: int, res_h: int, out_dir: Path, frame_list=None, f
         subprocess.run(cmd, env=env, check=True)
         return
 
-    # Full sequence: split across 2 parallel workers (1 core each, separate X displays) for 100% 2-vCPU saturation!
+    # Full sequence: split across 2 parallel workers (1 thread each) for 100% 2-vCPU saturation!
     mid = total_frames // 2
-    env1 = os.environ.copy()
-    env1["DISPLAY"] = ":99"
-    env1["LP_NUM_THREADS"] = "1"
+    env1 = clean_blender_env({"LP_NUM_THREADS": "1"})
     cmd1 = base_args + ["--start", "1", "--end", str(mid)]
 
-    env2 = os.environ.copy()
-    env2["LP_NUM_THREADS"] = "1"
-    cmd2 = ["xvfb-run", "-a", "-s", "-screen 0 1280x1920x24"] + base_args + ["--start", str(mid + 1), "--end", str(total_frames)]
+    env2 = clean_blender_env({"LP_NUM_THREADS": "1"})
+    cmd2 = base_args + ["--start", str(mid + 1), "--end", str(total_frames)]
 
     print(f"[BLENDER] Launching 2 parallel 1080x1920 workers: [1..{mid}] & [{mid+1}..{total_frames}]...", flush=True)
     p1 = subprocess.Popen(cmd1, env=env1)
